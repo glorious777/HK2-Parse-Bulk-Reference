@@ -8,7 +8,7 @@ library(ggplot2)
 library(ggrepel)
 library(patchwork)
 
-setwd("/Users/c1563616/Desktop/WKRU/scsnRNAseq_Data_Analysis/HK2_RNA_seq_raw_data")
+# Run from the project root directory containing data files
 
 # ==============================================================================
 # 1. SINGLE-CELL PARSE EVERCODE PROCESSING, HARMONY INTEGRATION & CELL CYCLE
